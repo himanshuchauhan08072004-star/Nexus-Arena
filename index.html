@@ -1725,10 +1725,11 @@ function layoutTicTacToe(){
     hex.onkeydown = (e)=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); onMove(i); } };
     svg.appendChild(hex);
 
+    const holder = document.createElementNS('http://www.w3.org/2000/svg','g');
+    holder.id = 'piece-'+i;
+    holder.setAttribute('transform',`translate(${pos.x},${pos.y})`);
     const mark = document.createElementNS('http://www.w3.org/2000/svg','g');
     mark.setAttribute('class','piece');
-    mark.id = 'piece-'+i;
-    mark.setAttribute('transform',`translate(${pos.x},${pos.y})`);
     const R = 19;
     mark.innerHTML =
       `<g class="x-cross">
@@ -1739,7 +1740,8 @@ function layoutTicTacToe(){
          <circle class="ring-outer" cx="0" cy="0" r="${R}"/>
          <circle class="ring-core" cx="0" cy="0" r="3.5"/>
        </g>`;
-    svg.appendChild(mark);
+    holder.appendChild(mark);
+    svg.appendChild(holder);
   });
 }
 
@@ -2689,7 +2691,7 @@ function placePiece(move,player){
   board = nb;
   const el = document.getElementById('piece-'+index);
   if(activeGame==='tictactoe'){
-    el.classList.add(player.toLowerCase(),'show');
+    el.querySelector('.piece').classList.add(player.toLowerCase(),'show');
     document.querySelector(`.hex[data-idx="${index}"]`).classList.add('filled');
   } else if(activeGame==='connect4'){
     el.classList.add(player.toLowerCase(),'show');
