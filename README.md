@@ -4,7 +4,7 @@
 
 A single-file, zero-dependency gaming platform with 7 games, a genuine AI opponent in three difficulty tiers, a reactive robot companion, and a distinct visual world for every game — all in one `index.html`.
 
-🔗 **Live:** [ai-tictactoe-olive.vercel.app](https://ai-tictactoe-olive.vercel.app)
+🔗 **Live:** https://nexus-arena-self.vercel.app/
 
 ---
 
