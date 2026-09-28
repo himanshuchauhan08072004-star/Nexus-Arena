@@ -1,10 +1,10 @@
-# 🎮 Nexus Arena
+## 🎮 Nexus Arena
 
 **The Future of Browser Gaming.**
 
 A single-file, zero-dependency gaming platform with 7 games, a genuine AI opponent in three difficulty tiers, a reactive robot companion, and a distinct visual world for every game — all in one `index.html`.
 
-🔗 **Live:** https://nexus-arena-self.vercel.app/
+## LIVE :- https://nexus-arena-self.vercel.app/
 
 ---
 
